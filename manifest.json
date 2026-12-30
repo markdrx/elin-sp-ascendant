@@ -1,0 +1,22 @@
+{
+    "files": {
+        "README.md": "41f391d46f05d95f8a4c126f8a91318f85494ecfa99bfcaef303aaa42dbe9e8e",
+        "classes/index.js": "f15cc3a0ff49104a553407c9a324be68a1391009a7693dd35dae0f10eeacfe7e",
+        "classes/mystic/README.md": "611c51c4ea4ac1d5e27bc1d28c0dc3ecbd27f5d5941b9b6747b4377e1e9506b3",
+        "classes/mystic/data/buffs.json": "411fa190ce11ac194c1cb6a92808a41a29c187fe2be291250d1fdbbb4dedc3c1",
+        "classes/mystic/data/skills.json": "baf0ebe63fcd31dd29aac182f5a660b0b3654f1da75c372927b7d26e1590cc40",
+        "classes/mystic/data/timings.json": "d00e53130d29f043f1665d1f6a28eafd557c630283d7c5d77c0efae58aed2e41",
+        "classes/mystic/index.js": "3ce4204f132669328ed9b032ecb97d5636f71013b535f1f82787528bbf8879a1",
+        "data/blockers.json": "e597dc776ccf4b94754832787324c9730001643dfa57a08037554758064745cd",
+        "index.js": "f0877c503dca0db5d42b5841f5d65b238f2e6c433d2ae8223abd30f1b308fdbb",
+        "lib/buffs.js": "cdcede073d4ff6ae52389c71a46c5ce091c1d37f8a2c6aea02412cb3162c8463",
+        "lib/clock.js": "ca6193b306f9aefb7c7117e4f874c4aeb356aa9e562d59ef4ba19da6d36c8a21",
+        "lib/core.js": "3100f973e58d0a132ff02dd53db306af2b33ec35831c1280c4f21ad402f60425",
+        "lib/latency.js": "0aa00510c6c42fa21ed78119b9e20c300163fc2a45ffae34bfcce9bcf747ae89",
+        "lib/profile.js": "cd19c674bc90d20fa19b37f8696c5ef7ddc67c027b0d8d194ef872b154eea641",
+        "lib/skills.js": "1c9b840bc00f8e5bce0852f62ef1b0220cee94b2982f4203c1c115b7a4981c53",
+        "lib/tick.js": "2f94346f91d7962e01b29deb99ec1064e13dd00465d422e63fa396fbb4cbb5fc",
+        "module.json": "e59b2cafea6c6f06d264c094203856c1a07a8e62bf2a7116ee3c1afb7cce8c8e",
+        "settings-migrator.js": "1c3c1bd93705cac1f4a0223cf6ec37dc173c25b782ea5329ad848ba7df7f74b7"
+    }
+}

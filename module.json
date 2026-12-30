@@ -1,0 +1,18 @@
+{
+    "name": "elin-sp",
+    "author": "Mark",
+    "description": "Skill prediction for Elins on Ascendant (patch 100.02): Mystic.",
+    "version": "0.22.0-ascendant.3",
+    "supportUrl": "https://github.com/markdrx/elin-sp-ascendant/issues",
+    "servers": [
+        "https://raw.githubusercontent.com/markdrx/elin-sp-ascendant/main/"
+    ],
+    "options": {
+        "cliName": "Elin SP",
+        "guiName": "Elin SP",
+        "reloadable": true,
+        "settingsVersion": 1,
+        "settingsFile": "module_settings.json",
+        "settingsMigrator": "settings-migrator.js"
+    }
+}
