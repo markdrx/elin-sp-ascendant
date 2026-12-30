@@ -1,8 +1,8 @@
 {
     "name": "elin-sp",
     "author": "Mark",
-    "description": "Skill prediction for Elins on Ascendant (patch 100.02): Mystic.",
-    "version": "0.22.0-ascendant.3",
+    "description": "Skill prediction for Elins on Ascendant (patch 100.02): Mystic and Priest.",
+    "version": "1.0.0",
     "supportUrl": "https://github.com/markdrx/elin-sp-ascendant/issues",
     "servers": [
         "https://raw.githubusercontent.com/markdrx/elin-sp-ascendant/main/"
