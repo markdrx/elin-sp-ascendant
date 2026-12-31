@@ -1,5 +1,5 @@
 'use strict';
-// elin-sp 1.3.6
+// elin-sp 1.4.0
 
 module.exports = [
     require('./mystic'),
@@ -7,4 +7,5 @@ module.exports = [
     require('./lancer'),
     require('./warrior'),
     require('./reaper'),
+    require('./ninja'),
 ];
