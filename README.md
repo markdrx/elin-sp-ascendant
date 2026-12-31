@@ -1,19 +1,19 @@
 # Elin SP for Ascendant
 
-Skill prediction for **Elins** on **Ascendant** (patch 100.02), for TERA Toolbox. Version 1.2.0.
+Skill prediction for **Elins** on **Ascendant** (patch 100.02), for TERA Toolbox. Version 1.3.0.
 
 Your skills show the moment you press them instead of waiting for the server, so they chain as if you had almost no ping. The higher
 your ping, the bigger the difference.
 
-It covers four classes so far: the **[Elin Mystic](classes/mystic/README.md)**, the **[Elin Priest](classes/priest/README.md)**, the **[Elin Lancer](classes/lancer/README.md)** and the **[Elin Warrior](classes/warrior/README.md)**. On any other character it does nothing.
+It covers five classes so far: the **[Elin Mystic](classes/mystic/README.md)**, the **[Elin Priest](classes/priest/README.md)**, the **[Elin Lancer](classes/lancer/README.md)**, the **[Elin Warrior](classes/warrior/README.md)** and the **[Elin Reaper](classes/reaper/README.md)**. On any other character it does nothing.
 
 ## Install
 
 1. Close the game and Toolbox.
 2. Disable every other skill prediction mod and ping remover, such as ngsp_100, ping-remover and ping-remover-asura. Elin SP stays inactive while
    one of them is loaded.
-3. Download `elin-sp-1.2.0.zip` from the [releases page](https://github.com/markdrx/elin-sp-ascendant/releases/latest), unzip it, and put the `elin-sp` folder into Toolbox's `mods` folder (`Client\Toolbox\app\mods` in your Ascendant folder).
-4. Start Toolbox and the game, log in on your Mystic, Priest, Lancer or Warrior, and type `/8 esp`. It should say "on" and the name of your class.
+3. Download `elin-sp-1.3.0.zip` from the [releases page](https://github.com/markdrx/elin-sp-ascendant/releases/latest), unzip it, and put the `elin-sp` folder into Toolbox's `mods` folder (`Client\Toolbox\app\mods` in your Ascendant folder).
+4. Start Toolbox and the game, log in on your Mystic, Priest, Lancer, Warrior or Reaper, and type `/8 esp`. It should say "on" and the name of your class.
 
 The first few skills after login can feel less smooth while the mod measures your connection.
 
