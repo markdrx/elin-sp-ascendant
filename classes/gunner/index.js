@@ -1,5 +1,5 @@
 'use strict';
-// elin-sp 1.5.0
+// elin-sp 1.5.2
 
 const { profile } = require('../../lib/profile');
 
@@ -23,9 +23,11 @@ module.exports = profile({
     needs: { 47: 10152342 },
     walkConnect: [7, 18],
     hitBuffs: { 43: 10152331 },
+    ownCool: [4],
     opens: { 11201: 235, 420101: 128 },
     secondStarts: true,
     instant: { 9: 201 },
+    early: { 9: { ms: 200, way: [[0, 0], [90, 5], [135, 8], [150, 13], [180, 23], [210, 33], [240, 48], [255, 55], [270, 64], [285, 72], [300, 81], [330, 99], [360, 116], [390, 132], [420, 147]] } },
     charges: { glyphs: [], buffs: {} },
     endBuffs: [10152000],
     staGlyphs: { [CHEAP]: [BURST, -10] },

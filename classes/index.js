@@ -1,5 +1,5 @@
 'use strict';
-// elin-sp 1.5.0
+// elin-sp 1.5.2
 
 module.exports = [
     require('./mystic'),
