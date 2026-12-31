@@ -1,5 +1,5 @@
 'use strict';
-// elin-sp 1.3.0
+// elin-sp 1.3.6
 
 const DEFAULTS = {
     enabled: true,

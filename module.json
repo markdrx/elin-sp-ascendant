@@ -2,7 +2,7 @@
     "name": "elin-sp",
     "author": "Mark",
     "description": "Skill prediction for Elins on Ascendant (patch 100.02): Mystic, Priest, Lancer, Warrior and Reaper.",
-    "version": "1.3.0",
+    "version": "1.3.6",
     "supportUrl": "https://github.com/markdrx/elin-sp-ascendant/issues",
     "servers": [
         "https://raw.githubusercontent.com/markdrx/elin-sp-ascendant/main/"
