@@ -1,5 +1,5 @@
 'use strict';
-// elin-sp 1.1.0
+// elin-sp 1.2.0
 
 const fs = require('fs');
 const path = require('path');
@@ -55,7 +55,7 @@ class ElinSP {
                     return null;
                 }
             }
-            book = this.books[cls.key] = new SkillBook(data, { blockers: this.blockers, glyphSpeeds: cls.glyphSpeeds, charges: cls.charges, speedOfBase: cls.speedOfBase, fixedTypes: cls.fixedTypes, attackSpeedTypes: cls.attackSpeedTypes, paceTypes: cls.paceTypes, plainConnect: cls.plainConnect, lockOn: cls.lockOn, holds: cls.holds, buffChain: cls.buffChain, rearOnly: cls.rearOnly, file: inj.learnedFile === undefined ? path.join(dir, TIMINGS) : inj.learnedFile });
+            book = this.books[cls.key] = new SkillBook(data, { blockers: this.blockers, glyphSpeeds: cls.glyphSpeeds, charges: cls.charges, speedOfBase: cls.speedOfBase, fixedTypes: cls.fixedTypes, attackSpeedTypes: cls.attackSpeedTypes, paceTypes: cls.paceTypes, plainConnect: cls.plainConnect, lockOn: cls.lockOn, holds: cls.holds, buffChain: cls.buffChain, closed: cls.closed, rearOnly: cls.rearOnly, file: inj.learnedFile === undefined ? path.join(dir, TIMINGS) : inj.learnedFile });
             book.buffData = inj.buffs !== undefined ? inj.buffs : inj.data ? null : undefined;
             if (book.buffData === undefined) { try { book.buffData = JSON.parse(fs.readFileSync(path.join(dir, 'buffs.json'), 'utf8')); } catch (e) { book.buffData = null; } }
         }
