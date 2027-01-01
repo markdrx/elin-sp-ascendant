@@ -1,5 +1,5 @@
 'use strict';
-// elin-sp 1.6.1
+// elin-sp 1.6.4
 
 const { profile } = require('../../lib/profile');
 
@@ -19,6 +19,7 @@ module.exports = profile({
     coolAfter: { 6: 10151131 },
     peace: [901, 902, 903],
     buffChain: true,
+    asks: { 4: [30] },
     glyphSpeeds: [{ group: 12, glyphs: { 29026: 1.25 } }],
     boosts: [{ buff: BLAZE, cat: 90003, mul: 1.25, start: false }],
     statBuffs: [{ buff: HASTE, share: 0.5, lasts: true }],

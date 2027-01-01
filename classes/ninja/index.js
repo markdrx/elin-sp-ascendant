@@ -1,5 +1,5 @@
 'use strict';
-// elin-sp 1.6.1
+// elin-sp 1.6.4
 
 const { profile } = require('../../lib/profile');
 
@@ -23,6 +23,9 @@ module.exports = profile({
     peace: [901, 902, 903],
     buffChain: true,
     again: [3],
+    againFrom: { 3: 670 },
+    asks: { 3: [30], 5: [30], 21: [15, 16, 17], 22: [50, 60] },
+    askAs: { 53130: 50930, 53230: 50930, 53330: 50930 },
     coolShared: [22],
     glyphConnect: { 32065: { 90100: 90131, 90130: 90131 } },
     boosts: Object.keys(BLAZES).map(b => ({ buff: Number(b), cat: 903, mul: BLAZES[b], start: false })),
