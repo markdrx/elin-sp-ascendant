@@ -1,5 +1,5 @@
 'use strict';
-// elin-sp 1.5.2
+// elin-sp 1.6.0
 
 const DEFAULTS = {
     enabled: true,
@@ -9,6 +9,7 @@ const DEFAULTS = {
     cooldownComp: true,
     correctPosition: true,
     buffs: true,
+    record: true,
     classes: {},
 };
 

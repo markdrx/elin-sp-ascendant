@@ -1,5 +1,5 @@
 'use strict';
-// elin-sp 1.5.2
+// elin-sp 1.6.0
 
 const { profile } = require('../../lib/profile');
 
@@ -15,6 +15,7 @@ module.exports = profile({
     dashAhead: true,
     teleports: { 22: { behind: 80, move: 180 }, 33: { behind: 80, move: 180 } },
     shown: [8, 9, 20, 24, 902, 903, 910],
+    stances: [100103, 100201],
     needs: { 23: 100700, 32: 100201, 33: 100201 },
     blocks: [32],
     blockRules: { release: 10, counter: 3, proof: true, chain: true, early: 600 },
